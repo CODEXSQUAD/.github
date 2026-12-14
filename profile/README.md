@@ -1,6 +1,6 @@
 
 <p align="center">
-  <img src="https://github.com/user-attachments/assets/04b70e05-842e-4b1b-be7f-5cee17119c51" width="500" alt="Linus RIP">
+  <img src="./codex-limits.gif" width="500" alt="Лимиты codex сброшены">
 </p>
 
 # Startup Ideas
